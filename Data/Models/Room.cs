@@ -12,7 +12,14 @@ public class Room
     public bool IsSmokingAllowed{get;set;}
 
     
-    public bool IsBooked {get; set;}
+    public bool IsAvailable {get; set;}=true;
 
     public double PricePerNight{get; set;}
+
+
+    public void Dispaly()
+    {
+        Console.WriteLine($"Room {RoomNumber} - {Type} -${PricePerNight}/night");
+        Console.WriteLine($" Status: {(IsAvailable? "Available" : "Booked")}");
+    }
 }

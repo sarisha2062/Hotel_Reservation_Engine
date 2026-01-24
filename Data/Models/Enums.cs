@@ -4,12 +4,11 @@ public enum RoomType
     Deluxe,
     Suite,
     Executive,
-    Family,
-    Presendital
+    Family
     
 }
 
-public enum RoomStauus
+public enum RoomStaus
 {
     Available,
     Occupied,
@@ -31,7 +30,7 @@ public enum ReservationStaus
 
 public enum PaymentStaus{
     Pending,
-    PAid,
+    Paid,
     Refunded,
     partiallyPaid,
     cancelled
@@ -41,7 +40,6 @@ public enum BedType{
     Single,
     Double,
     Queen,
-    King,
-    Twin
+    King
     
 }
